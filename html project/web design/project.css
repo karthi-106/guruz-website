@@ -1,0 +1,333 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.two{
+    border: 2px;
+    color: rgb(0, 0, 0);
+    display: flex;
+ 
+} 
+
+ 
+
+img{ 
+    
+    position: relative;
+    right: 20px; 
+    bottom: 15px;
+}
+b{ 
+    width: -100px;
+    display: grid;
+    grid-template-columns: 150px;
+    font-size: 25px;
+    position: relative;
+    top: 20px;
+  
+}
+
+.three{
+    width: 500px;
+    
+ 
+    
+    
+    .a{
+    position: relative;
+    top: 8px;
+    left: 350px;
+    font-size: 20px;
+    text-align: center;
+    padding-top: 15px;
+    border: 1px solid black ;
+    height: 40px;
+    width: 200px;
+
+}
+i{
+    font-size: 20px;
+    position: relative;
+    left: 643px;
+    bottom: 30px;
+}
+.b{
+    width: 100px;
+    font-size: 25px;
+    padding-left: 680px;
+    position:relative;
+    bottom: 40px;   
+}
+.z{
+    
+    font-size:30px;
+    border-radius: 5px;
+    background-color: rgb(128, 214, 253);
+    height: 50px;
+    width: 100px;
+    position: relative;
+    left: 820px;
+    bottom: 75px;
+    
+}
+
+}
+
+.four{
+   
+    position:relative;
+    right: 930px;
+    bottom: 50px;
+
+}
+.d{
+    font-size: 2cm;
+   width: 1000px;
+   position: relative;
+   bottom:700px;
+   right: 100px;
+
+}
+.e{
+    width: 500px;
+    color: rgb(255, 255, 255);
+    font-size: 2cm;
+    position: relative;
+    right: 100px;
+    bottom: 680px;
+    
+}
+.f{
+    background-color: rgb(255, 255, 255);
+    font-size: x-large;
+    border-radius: 10px;
+    position: relative;
+    right: 90px; 
+    bottom: 650px;
+     width:230px;
+    
+}
+.five{
+
+    width: 100px;
+    position: relative;
+    bottom: 670px;
+    right: 57px;
+
+}
+.g{
+    width: 500px;
+    font-size: 1cm;
+    position:relative;
+    right: 130px;
+    bottom: 250px;
+    color: rgb(154, 159, 161);
+}
+.h{
+    width: 800px;
+    font-size: 50px;
+    position: relative;
+    right: 210px;
+    bottom: 200px;
+}
+.six{
+    width: 1500px;
+   
+    display: grid;
+    grid-template-columns: 550px 550px 550px;
+   
+    position: relative;
+    right: 700px;
+    bottom: 100px;
+}
+.threesix{
+   width: 100px;
+   
+   display: flex;
+    position: relative;
+    right: 700px;
+    bottom: 100px;
+    .sp{
+        font-size: 1cm;
+        
+    }
+    .da{
+        font-size: 1cm;
+        padding-left:400px;
+    }
+    .mu{
+        font-size: 1cm;
+        padding-left: 430px;
+    }
+}
+.twosix{
+        width: 1500px;
+        display: flex;
+            position: relative;
+    right: 700px;
+    bottom:1px;
+    
+    .yo{
+        padding-left: 360px;
+
+    }
+    .ac{
+        padding-left: 400px;
+    }
+   
+
+   
+
+}
+.foursix{
+     width: 100px;
+     display: flex;
+
+     .th{
+        font-size: 1cm;
+        position: relative;
+        right: 700px;
+        
+
+     }
+     .ga{
+        font-size: 1cm;
+        position: relative;
+        right: 270px;
+        
+
+     }
+     .ng{
+        font-size: 1cm;
+        position: relative;
+        left: 200px;
+       
+
+     }
+}
+   
+.seven{
+    background-color: rgba(193, 214, 224, 0.233);
+    height: 700px;
+    width: 1875px;
+    position: relative;
+    right: 930px;
+    top: 30px;
+   
+    
+}
+.nine{
+    height: 200px;
+    position: relative;
+    right: 700px;
+    bottom:920px;
+}
+
+.j{
+    width: 800px;
+    font-size:40px;
+    position: relative;
+    left: 500px;
+    bottom: 500px;
+    color: rgb(255, 122, 60);
+}   
+.k{
+    width: 900px;
+    font-size: 25px;
+    position: relative;
+    left: 500px;
+    bottom: 470px;
+}
+.eleven{
+    width: 400px;
+    position: relative;
+    left: 600px;
+    bottom: 370px;
+}
+.twelve{
+    
+    background-color:rgba(193, 214, 224, 0.233) ;
+    height: 700px;
+    width: 1875px;
+    position: relative;
+    right: 230px;
+    bottom: 330px;
+    .l{
+        width: 500px;
+        font-size: 25px;
+        position: relative;
+        bottom:-20px;
+        left: 1030px;
+    }
+    .m{
+        width: 500px;
+
+    color: rgb(255, 122, 60);
+    position: relative;
+    font-size: 40px;
+    top: 50px;
+    left: 730px;
+    }
+    .n{
+        width: 1000px;
+        position: relative;
+        font-size: 25px;
+        left: 730px;
+        top: 80px;
+    }
+}
+.fourteen{
+    width: 100px;
+    position: relative;
+    bottom: 700px;
+    left: 620px;
+
+}
+.fiveteen{
+    width: 100px;
+    position: relative;
+    bottom: 1580px;
+}
+.test{
+    width: 500px;
+    font-size: 20px;
+    position: relative;
+    top: 130px;
+    left: 480px;
+}
+.est{width: 500px;
+     font-size: 20px;
+    position: relative;
+    top: 150px;
+    left: 490px;
+    
+}
+.image{
+    position: relative;
+    top: 50px;
+    right: 50px;
+}
+.icon{
+    position: relative;
+    left: 700px;
+    top: 10px;
+}
+.part{
+    font-size: 15;
+    position: relative;
+    left: 670px;
+    bottom: 50px;
+}
+.phone{
+    position: relative;
+    left: 700px;
+    top: 10px;
+}
+.number{
+    width: 150px;
+    font-size: 15;
+    position: relative;
+    left: 670px;
+    bottom: 50px;
+}
